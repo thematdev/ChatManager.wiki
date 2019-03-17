@@ -8,3 +8,4 @@ Changelog(starting from **ALPHA** 4 version):
 # ALPHA 5.0.1
 1. Mini-fix: removed shit from code
 2. Mini-fix: improved handling /cm command(removed exception while incorrect using)
+3. Mini-fix: added reloading notifications(AutoMessage class) for future developing
