@@ -13,3 +13,21 @@ All types of notifications for users with next features:
 ## Advancement notifications
 1. Customizing icons: diamond, iron, and another items(may be from mods)
 2. Pushing messages with header and footer to player's advancement bar.
+# How to use config file
+All plugins, which have config.yml file saving it in it's folder (yourserver/plugins/pluginname/config.yml) and your plugin is not exception.
+All notifications setting is in config.yml file.
+Config file has the following structure:
+
+
+`auto:`
+
+    `notifications:`
+
+        `chat:`
+
+            `#...`
+
+        `advancement:`
+
+            `#...`
+Chat notification is list of map which are like following:
