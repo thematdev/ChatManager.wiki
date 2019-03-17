@@ -1,9 +1,10 @@
-This is ChatManager by thematdev! This is not public plugin, but you can use it, just change messages. This is **<b>ALPHA</b>** version of plugin.
-
-Because we trying to port it on 1.13. Update is ready on 80%! Commit and release soon.
-TODO:
-- Use LuckPerms API instead of PEX.
-- Add notification extending ierarchy(completed)
-- Add advancement messages and notifications(completed)
-- Add reflection class(completed)
-- Add config class(completed)
+Changelog(starting from **ALPHA** 4 version):
+# ALPHA 4: 
+1. Ported to 1.13-1.13.2
+2. Added advancement notifications(with many bugs and don't working at 99% cases)
+3. Removed PEX and all user-handling system.
+# ALPHA 5:
+1. Advancement notifications works very well(Major fix)
+# ALPHA 5.0.1
+1. Mini-fix: removed shit from code
+2. Mini-fix: improved handling /cm command(removed exception while incorrect using)
