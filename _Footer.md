@@ -1,3 +1,1 @@
-Go to Main page.
-
-*facepalm*
+vk.com/thematdev - contact developer.
