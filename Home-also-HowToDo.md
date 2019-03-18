@@ -16,9 +16,8 @@ All types of notifications for users with next features:
 # How to use config file
 All plugins, which have config.yml file saving it in it's folder (yourserver/plugins/pluginname/config.yml) and your plugin is not exception.
 All notifications setting is in config.yml file.
-Config file has the following structure:
-https://ibb.co/2ZmZGYt
-Chat notification example:
-https://ibb.co/hgSfc2s
-Advancement notification exmaple:
-https://ibb.co/xMs0W8V
+Config file has the following structure[. (click)](https://ibb.co/2ZmZGYt)
+
+Chat notification example [is here.](https://ibb.co/hgSfc2s)
+
+Advancement notification exmaple [is here.](https://ibb.co/xMs0W8V)
