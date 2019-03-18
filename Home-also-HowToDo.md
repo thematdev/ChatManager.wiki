@@ -1,6 +1,6 @@
 This is a wiki of ChatManager plugin by thematdev.
 
-Now it is **ALPHA** 5.0.1 version of a plugin, but it already have many functions and it may be very useful.
+It is **ALPHA** 5.0.1 version of a plugin, but it already have many functions and it may be very useful.
 
 # What this plugin can do?
 All types of notifications for users with next features:
