@@ -1,6 +1,6 @@
 Changelog(starting from **ALPHA** 4 version):
 # ALPHA 4: 
-1. Ported to 1.13-1.13.2
+1. Ported to 1.13-1.13.2 from 1.8-1.8.9
 2. Added advancement notifications(with many bugs and don't working at 99% cases)
 3. Removed PEX and all user-handling system.
 # ALPHA 5:
