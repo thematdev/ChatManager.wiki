@@ -4,7 +4,7 @@ It is **ALPHA** 5.0.1 version of a plugin, but it already have many functions an
 
 # What this plugin can do?
 All types of notifications for users with next features:
-1. Sending messages to users, which have permission node(for all permission systems(pex, vault, etc))
+1. Sending messages to users, which have permission node to access it(for all permission systems(pex, vault, etc))
 2. Customizing delay of notification
 3. You may have many notifications with different types, delays, permission access, messages at the same time.
 # What can do notifications?
