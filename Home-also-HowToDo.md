@@ -16,3 +16,5 @@ All types of notifications for users with next features:
 # How to use config file
 All plugins, which have config.yml file saving it in it's folder (yourserver/plugins/pluginname/config.yml) and your plugin is not exception.
 All notifications setting is in config.yml file.
+Config file has the following structure:
+![1](http://skrinshoter.ru/s/180319/Bdm3MYSl)
