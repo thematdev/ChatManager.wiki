@@ -5,7 +5,7 @@ Changelog(starting from **ALPHA** 4 version):
 3. Removed PEX and all user-handling system.
 # ALPHA 5:
 1. Advancement notifications works very well(Major fix)
-# ALPHA 5.0.1:
+## ALPHA 5.0.1:
 1. Mini-fix: removed shit from code
 2. Mini-fix: improved handling /cm command(removed exception while incorrect using)
 3. Mini-fix: added reloading notifications(AutoMessage class) for future developing
