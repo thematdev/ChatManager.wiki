@@ -12,3 +12,6 @@ Changelog(starting from **ALPHA** 4 version):
 3. Mini-fix: added reloading notifications(AutoMessage class) for future developing
 ## ALPHA 5.0.2:
 1. Mini-fix: Removed shit from code, and started working for actions-api(next patch). Will be ended till 11.04.2019
+## ALPHA 5.0.3:
+1. Code-style: Added lombok, replaces all getters and setters with annotations.
+2. Code-style: config.yml example and plugin.yml changed.
