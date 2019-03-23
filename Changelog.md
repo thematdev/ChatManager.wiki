@@ -11,4 +11,4 @@ Changelog(starting from **ALPHA** 4 version):
 2. Mini-fix: improved handling /cm command(removed exception while incorrect using)
 3. Mini-fix: added reloading notifications(AutoMessage class) for future developing
 ## ALPHA 5.0.2:
-Mini-fix: Removed shit from code, and started working for actions-api(next patch). Will be ended till 11.04.2019
+1. Mini-fix: Removed shit from code, and started working for actions-api(next patch). Will be ended till 11.04.2019
