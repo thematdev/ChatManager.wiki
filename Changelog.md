@@ -3,6 +3,7 @@ Changelog(starting from **ALPHA** 4 version):
 1. Ported to 1.13-1.13.2 from 1.8-1.8.9
 2. Added advancement notifications(with many bugs and don't working at 99% cases)
 3. Removed PEX and all user-handling system.
+4. Added static Main instance, removed all refs in other classes.
 # ALPHA 5:
 1. Advancement notifications works very well(Major fix)
 ## ALPHA 5.0.1:
