@@ -5,7 +5,7 @@ Changelog(starting from **ALPHA** 4 version):
 3. Removed PEX and all user-handling system.
 4. Added static Main instance, removed all refs in other classes.
 # ALPHA 5:
-1. Advancement notifications works very well(Major fix)
+1. Major-fix: Advancement notifications works very well
 ## ALPHA 5.0.1:
 1. Mini-fix: removed shit from code
 2. Mini-fix: improved handling /cm command(removed exception while incorrect using)
@@ -15,3 +15,5 @@ Changelog(starting from **ALPHA** 4 version):
 ## ALPHA 5.0.3:
 1. Code-style: Added lombok, replaces all getters and setters with annotations.
 2. Code-style: config.yml example and plugin.yml changed.
+## ALPHA 5.1.0:
+1. Major-addition: Configuration system is completely now for .yml.
